@@ -1,0 +1,7 @@
+{
+    "posts": [
+      { "id": 1, "author": "Thiyagu", "bookname": "Thiyagu Sarithiram" },
+      { "id": 2, "author": "Rafiq", "bookname": "Rafi Bhaai Sarithiram" },
+      { "id": 3, "author": "Thiyagu", "bookname": "Thiyagu Sarithiram" }
+    ]
+}

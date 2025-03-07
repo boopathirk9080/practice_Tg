@@ -1,0 +1,21 @@
+.body{
+    font-family: "Poppins", serif;
+}
+.container{
+    width: 60%;
+    margin: 0px auto;
+    padding: 15px;
+    border: 2px solid #e43232;
+}
+.Header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+}
+button{
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}

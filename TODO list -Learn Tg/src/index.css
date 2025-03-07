@@ -1,0 +1,41 @@
+/* ProductList.jsx */
+.productlist {
+  text-align: center;
+}
+
+.products {
+  width: 98vw;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start; /* Align items at the top */
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  flex-grow: 1;
+  max-width: 280px; /* Prevent excessive stretching */
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px; /* Improved spacing */
+}
+
+.card-text {
+  overflow: auto; /* Prevents unnecessary scrollbars */
+  max-height: 150px; /* Adjusted height */
+}
+
+.preloader{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  margin-top: 200px;
+
+
+}
